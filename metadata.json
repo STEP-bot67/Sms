@@ -1,0 +1,6 @@
+{
+  "name": "ATS Safety Manual",
+  "description": "Safety Management System Manual application for Aviation Technical Services Limited.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
